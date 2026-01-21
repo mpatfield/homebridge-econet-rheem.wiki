@@ -1,2 +1,6 @@
 ### [Home](https://github.com/mpatfield/homebridge-econet-rheem/wiki)
-### [TODO](TODO) 
+### [Getting Started](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Getting-Started) 
+### [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup) 
+### [Eve App Support](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Eve-App-Support) 
+### [JSON Configuration](https://github.com/mpatfield/homebridge-econet-rheem/wiki/JSON-Configuration) 
+### [Known Limitations](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Known-Limitations) 
