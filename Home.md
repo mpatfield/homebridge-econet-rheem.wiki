@@ -4,17 +4,18 @@
 
 <h2 align="center">Welcome to the<br>Homebridge Econet Rheem Wiki!</h2>
 
-<h2 align="center"></h2>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-econet-rheem/wiki/Getting-Started>Getting Started</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-econet-rheem/wiki/JSON-Configuration>JSON Configuration</a></h3>
+
 <h3 align="center"><a href=TODO>TODO</a></h3>
-
-
+<h3 align="center"><a href=TODO>TODO</a></h3>
+<h3 align="center"><a href=TODO>TODO</a></h3>
+<h3 align="center"><a href=TODO>TODO</a></h3>
 
 ## Known Limitations
 
 * Water Heaters
   * Switching modes is not possible, only enable/disable and adjusting desired temperature
-* Celcius should work but is untested
-  * *Please let me know if you have successfully used ºC by [creating a ticket](https://github.com/mpatfield/homebridge-econet-rheem/issues/new/choose) so I can remove this*
 
 ## Account Sharing
 
@@ -25,33 +26,6 @@ Rheem only allows one device to be subscribed to real-time updates, so if you op
 The plugin will eventually resubscribe after being idle for an extended period, but you could miss updates in the meantime. Using a separate account will avoid this issue.
 
 To get started, visit "Account Sharing" in the Rheem app menu.
-
-## Configuration
-
-Using the Homebridge Config UI is the easiest way to set up this plugin. However, if you wish to do things manually then you will need to add the following to your Homebridge `config.json`:
-
-```json
-{
-  "name": "Econet Rheem",
-  "email": "string",
-  "password": "string",
-  "devices": [
-      {
-          "serialNumber": "string",
-          "deviceName": "string",
-          "activeKey": "string"
-      }
-      ...
-  ],
-  "verbose": false,
-  "platform": "HomebridgeEconetRheem"
-}
-```
-
-- `platform`: (Required) Must be "HomebridgeEconetRheem"
-- `email`: (Required) Your Econet account email
-- `password`: (Required) Your Econet account password
-- `verbose`: (Optional) Set to `true` to enable additional debug logging. Default is `false`
 
 ## Device Details
 
