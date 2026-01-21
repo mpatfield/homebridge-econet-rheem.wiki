@@ -28,6 +28,6 @@ Using the Homebridge Config UI is the easiest way to set up this plugin. However
 | `name` | yes | The name of the plugin to display in the logs |
 | `email` | yes | Your Econet account email |
 | `password` | yes | Your Econet account password |
-| `devices` | no | See [Device Details](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Device-Details) for more info |
+| `devices` | no | See [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup) for more info |
 | `disableLogging` | no | If true, logging will be reduced to errors and warnings only |
 | `debug` | no | If true, the plugin will produce lots of additional logging for debugging purposes |
