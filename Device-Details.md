@@ -38,4 +38,4 @@ For `deviceName` and `activeKey`, you will need to connect to your device's WiFi
 4. Copy the pieces you need and paste them into the config UI under the "Devices" section
 5. Reconnect your device to your WiFi network by opening the Rheem app and choosing "Add Product"
 
-Enter the `serialNumber`, `deviceName`, and `activeKey` you collected from above in the Homebridge Econet Rheem config UI and restart Homebridge. You should now see more accurate real-time information in the Home app!
+Enter the `serialNumber`, `deviceName`, and `activeKey` you collected from above in the Homebridge Econet Rheem config UI and restart Homebridge. You should now start seeing more accurate real-time information in the Home app!
