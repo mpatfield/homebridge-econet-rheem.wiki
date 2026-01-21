@@ -14,4 +14,4 @@ To get started, visit "Account Sharing" in the Rheem app menu.
 
 ## Advanced Setup
 
-See [Device Details](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Device-Details)
+See [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup)
