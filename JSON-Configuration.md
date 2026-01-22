@@ -15,6 +15,7 @@ Using the Homebridge Config UI is the easiest way to set up this plugin. However
       }
       ...
   ],
+  "enableHistory": boolean
   "disableLogging": boolean,
   "debug": boolean,
   "platform": "HomebridgeEconetRheem"
@@ -29,5 +30,6 @@ Using the Homebridge Config UI is the easiest way to set up this plugin. However
 | `email` | yes | Your Econet account email |
 | `password` | yes | Your Econet account password |
 | `devices` | no | See [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup) for more info |
+| `enableHistory` | no | See [Eve App Support](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Eve-App-Support) for more info |
 | `disableLogging` | no | If true, logging will be reduced to errors and warnings only |
 | `debug` | no | If true, the plugin will produce lots of additional logging for debugging purposes |
