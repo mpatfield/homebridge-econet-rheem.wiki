@@ -2,7 +2,9 @@ _⚠️ This has only been confirmed with a 2024 Heat Pump Water Heater (XE65T10
 
 <h2></h2>
 
-While optional, providing additional details about your device gives more accurate real-time info, such as the true current water temperature for water heaters. To use this feature, you will need to collect additional info about your device: `serialNumber`, `deviceName`, and `activeKey`.
+Simple setup appears to provide all the necessary real-time info for Thermostats, e.g., setpoint(s), current temperature, and humidity. However, Water Heaters only receive the setpoint, but not the current temperature. While optional, providing additional details about your water heater gives more accurate, real-time info.
+
+To use this feature, you will need to collect additional info about your device: `serialNumber`, `deviceName`, and `activeKey`.
 
 The easiest way to get the `serialNumber` is by visiting [this site](https://mpatfield.github.io/homebridge-econet-rheem/serials.html). Enter your Econet username and password, and it'll give you a list of serial numbers.
 
