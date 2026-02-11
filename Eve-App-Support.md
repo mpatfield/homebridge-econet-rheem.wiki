@@ -1,7 +1,9 @@
 If you use [Eve](https://apps.apple.com/us/app/eve-for-matter-homekit/id917695792), then there are some additional features available:
+
 - Temperature history for water heaters and thermostats
-- Humidity history for Thermostats
+- Humidity history for thermostats
 - Current consumption (watts) and total consumption (kWh) for water heaters
+- Hot water available, recovery rate, and ambient temperature for water heaters
 
 To use this feature, choose "Enable History" in the config UI.
 
