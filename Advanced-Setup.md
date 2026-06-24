@@ -1,4 +1,8 @@
-_⚠️ This has only been confirmed with a 2024 Heat Pump Water Heater (XE65T10HM00U0). It will not work with water heaters using the Home Comfort WiFi Module. You are welcome to try other equipment, but you may run into issues. If you do, please [open a ticket](https://github.com/mpatfield/homebridge-econet-rheem/issues/new/choose) and we can work together to try and support your equipment._
+> [!WARNING]  
+> This has only been confirmed with a 2024 Heat Pump Water Heater (XE65T10HM00U0). It will not work with water heaters using the [Home Comfort WiFi Module](https://www.amazon.com/Rheem-Comfort-Performance-Platinum-Heaters/dp/B00NOH3HK6). Feel free to try other equipment, but you may run into issues.
+
+> [!NOTE]  
+> If this setup works for you, please [let me know on Discord](https://discord.gg/DmwrnkgvpC) so I can update the wiki. Otherwise, if you are feeling adventurous, [open a ticket](https://github.com/mpatfield/homebridge-econet-rheem/issues/new/choose) and we can work together to try and support your equipment.
 
 <h2></h2>
 
