@@ -1,14 +1,22 @@
-> [!WARNING]  
-> This has only been confirmed with a 2024 Heat Pump Water Heater (XE65T10HM00U0). It will not work with water heaters using the [Home Comfort WiFi Module](https://www.amazon.com/Rheem-Comfort-Performance-Platinum-Heaters/dp/B00NOH3HK6). Feel free to try other equipment, but you may run into issues.
+## Do I need to do this?
 
-> [!NOTE]  
-> If this setup works for you, please [let me know on Discord](https://discord.gg/DmwrnkgvpC) so I can update the wiki. Otherwise, if you are feeling adventurous, [open a ticket](https://github.com/mpatfield/homebridge-econet-rheem/issues/new/choose) and we can work together to try and support your equipment.
+For Thermostats, you do not need to follow these steps. The basic setup (username and password only) appears to provide all the necessary functionality to control setpoint(s) and view current temperature and humidity.
 
-<h2></h2>
+However, Water Heaters only receive the setpoint, but not the current temperature. While optional, following the steps below will provide additional details about your water heater, giving more accurate, real-time info.
 
-Simple setup appears to provide all the necessary real-time info for Thermostats, e.g., setpoint(s), current temperature, and humidity. However, Water Heaters only receive the setpoint, but not the current temperature. While optional, providing additional details about your water heater gives more accurate, real-time info.
+This has only been confirmed to work on the following equipment:
+• 2024 Heat Pump Water Heater (XE65T10HM00U0)
 
-To use this feature, you will need to collect additional info about your device: `serialNumber`, `deviceName`, and `activeKey`.
+It WILL NOT work with these (discussion [here](https://github.com/mpatfield/homebridge-econet-rheem/issues/269#issuecomment-5220718036)):
+• Water heaters using the [Home Comfort WiFi Module](https://www.amazon.com/Rheem-Comfort-Performance-Platinum-Heaters/dp/B00NOH3HK6)
+• IKONIC SR-Series Condensing Tankless Water Heater
+
+> [!NOTE]
+> If this setup works for you, please [let me know on Discord](https://discord.gg/DmwrnkgvpC) so I can update this wiki
+
+## Step-By-Step Instructions
+
+You will need to collect the following info about your device: `serialNumber`, `deviceName`, and `activeKey`.
 
 The easiest way to get the `serialNumber` is by visiting [this site](https://mpatfield.github.io/homebridge-econet-rheem/serials.html). Enter your Econet username and password, and it'll give you a list of serial numbers.
 
