@@ -2,17 +2,23 @@
 
 For Thermostats, you do not need to follow these steps. The basic setup (username and password only) appears to provide all the necessary functionality to control setpoint(s) and view current temperature and humidity.
 
-However, Water Heaters only receive the setpoint, but not the current temperature. While optional, following the steps below will provide additional details about your water heater, giving more accurate, real-time info.
+However, Water Heaters only receive the setpoint, but not the current temperature. While optional, following the steps below will give more accurate, real-time info.
 
 This has only been confirmed to work on the following equipment:
-• 2024 Heat Pump Water Heater (XE65T10HM00U0)
+* 2024 Heat Pump Water Heater (XE65T10HM00U0)
+
+<br/>
 
 It WILL NOT work with these (discussion [here](https://github.com/mpatfield/homebridge-econet-rheem/issues/269#issuecomment-5220718036)):
-• Water heaters using the [Home Comfort WiFi Module](https://www.amazon.com/Rheem-Comfort-Performance-Platinum-Heaters/dp/B00NOH3HK6)
-• IKONIC SR-Series Condensing Tankless Water Heater
+* Water heaters using the [Home Comfort WiFi Module](https://www.amazon.com/Rheem-Comfort-Performance-Platinum-Heaters/dp/B00NOH3HK6)
+* IKONIC SR-Series Condensing Tankless Water Heater
+
+<br/>
 
 > [!NOTE]
 > If this setup works for you, please [let me know on Discord](https://discord.gg/DmwrnkgvpC) so I can update this wiki
+
+<br/>
 
 ## Step-By-Step Instructions
 
