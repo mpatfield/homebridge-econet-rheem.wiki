@@ -1,30 +1,6 @@
-## Do I need to do this?
+You can set up the features below per device.
 
-For Thermostats, you do not need to follow these steps. The basic setup (username and password only) appears to provide all the necessary functionality to control setpoint(s) and view current temperature and humidity.
-
-However, Water Heaters only receive the setpoint, but not the current temperature. While optional, following the steps below will give more accurate, real-time info.
-
-This has only been confirmed to work on the following equipment:
-* 2024 Heat Pump Water Heater (XE65T10HM00U0)
-
-<br/>
-
-It WILL NOT work with these (discussion [here](https://github.com/mpatfield/homebridge-econet-rheem/issues/269#issuecomment-5220718036)):
-* Water heaters using the [Home Comfort WiFi Module](https://www.amazon.com/Rheem-Comfort-Performance-Platinum-Heaters/dp/B00NOH3HK6)
-* IKONIC SR-Series Condensing Tankless Water Heater
-
-<br/>
-
-> [!NOTE]
-> If this setup works for you, please [let me know on Discord](https://discord.gg/DmwrnkgvpC) so I can update this wiki
-
-<br/>
-
-## Step-By-Step Instructions
-
-You will need to collect the following info about your device: `serialNumber`, `deviceName`, and `activeKey`.
-
-The easiest way to get the `serialNumber` is by visiting [this site](https://mpatfield.github.io/homebridge-econet-rheem/serials.html). Enter your Econet username and password, and it'll give you a list of serial numbers.
+To do this, you will need the `serialNumber` of the device. The easiest way to get this is by visiting [this site](https://mpatfield.github.io/homebridge-econet-rheem/serials.html). Enter your Econet username and password, and it'll give you a list of devices and serial numbers.
 
 ```json
 {
@@ -35,7 +11,42 @@ The easiest way to get the `serialNumber` is by visiting [this site](https://mpa
 
 Alternatively, you can find your serial number by setting `"debug": true` in your JSON config and searching for `serial_number` in the large `getLocations()` JSON response. If you have multiple devices, make sure you are getting the correct serial number.
 
-For `deviceName` and `activeKey`, you will need to connect to your device's WiFi.
+### Features
+
+| Feature | Description |
+| ------- | ----------- |
+| Remove from HomeKit | When enabled, the device will be ignored and not displayed in Apple Home |
+| Alert Sensor | When enabled, water heater alerts will trigger a sensor of your choosing (leak, contact, occupancy, or motion) |
+| Shut-Off Valve Sensor | When enabled, a contact sensor will be added to represent the valve's open/closed state |
+| Health | When enabled, displays heating element and/or compressor health as a percentage in the [Eve](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Eve-App-Support) app |
+| Total Consumption | When enabled, displays total (lifetime) power usage in kWh in the [Eve](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Eve-App-Support) app<br/>Not needed if `deviceName` and `activeKey` are provided (see below)
+
+<br/>
+
+### Advanced Setup for Water Heaters
+
+By default, water heaters only receive the setpoint, but not the current temperature. While optional, providing "Device Name" and "Active Key" will give more accurate, real-time info, including `Current Temperature`, `Current Consumption` (watts), and `Temperature Δ`.
+
+<br/>
+
+This has only been confirmed to work on the following equipment, but should work with others:
+* 2024 Heat Pump Water Heater (XE65T10HM00U0)
+
+<br/>
+
+⚠️ This feature WILL NOT work with these (discussion [here](https://github.com/mpatfield/homebridge-econet-rheem/issues/269#issuecomment-5220718036)):
+* Water heaters using the [Home Comfort WiFi Module](https://www.amazon.com/Rheem-Comfort-Performance-Platinum-Heaters/dp/B00NOH3HK6)
+* IKONIC SR-Series Condensing Tankless Water Heater
+
+<br/>
+
+Please [let me know on Discord](https://discord.gg/DmwrnkgvpC) if this feature works for your model so I can update this wiki.
+
+<br/>
+
+**Step-By-Step Instructions**
+
+You will need to collect "Device Name" and "Active Key" by connecting directly to your device's WiFi. This unfortunately requires resetting your water heater's WiFi before reconnecting to your network.
 
 1. Put your equipment in WiFi setup mode — for most controllers, press and hold the WiFi button
 2. Connect to the WiFi network (e.g., *EcoNet-XXXX*)
@@ -55,7 +66,7 @@ For `deviceName` and `activeKey`, you will need to connect to your device's WiFi
 }
 ```
 
-4. Copy the pieces you need and paste them into the config UI under the "Devices" section
+4. Copy the pieces you need and paste them into the config UI in the "Device Features" section
 5. Reconnect your device to your WiFi network by opening the Rheem app and choosing "Add Product"
 
-Enter the `serialNumber`, `deviceName`, and `activeKey` you collected from above in the Homebridge Econet Rheem config UI and restart Homebridge. You should now start seeing more accurate real-time information in the Home app!
+Once these have been added in the Homebridge Econet Rheem config UI, restart Homebridge and you should now start seeing more accurate real-time information in the Home app!
