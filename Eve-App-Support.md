@@ -10,13 +10,11 @@ If you use [Eve](https://apps.apple.com/us/app/eve-for-matter-homekit/id91769579
 **Water Heaters**
 | Feature | Description |
 | ------- | ----------- |
-| History | Requires [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup) |
+| History | See [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup) |
 | Total Consumption | Displays total (lifetime) power usage in kWh - no need to enable the feature if using [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup) |
 | Health | Displays heating element and/or compressor health as a percentage |
 
 Additional info is available when using [Advanced Setup](https://github.com/mpatfield/homebridge-econet-rheem/wiki/Advanced-Setup)
-
-
 
 <br/>
 
